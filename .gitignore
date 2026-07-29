@@ -10,15 +10,27 @@
 *.pidb
 *.booproj
 
-# Báo cáo đồ án (không upload lên git)
+# Local project documents
 bao_cao/
+CV/
+docs/
+CLAUDE.md
+.agents/
+.claude/
+
+# Generated GitHub assessment files
+.github/appmod/
+.github/modernize/
+
+# One-off data migration tools
+tools/
 
 # Save files
 AutoSave.json
 SaveFile*.json
 UserSettings/
 
-# Cloudflare / KV local state
+# Cloudflare local state
 CloudflareWorker/.wrangler/
 KVData/.wrangler/
 
@@ -29,7 +41,6 @@ KVData/.wrangler/
 *.lscache
 .vs/
 .idea/
-.claude/settings.local.json
 
 # Local secrets and JavaScript tooling
 .env
