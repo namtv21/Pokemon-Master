@@ -78,11 +78,7 @@ KVData/                 Dữ liệu companion được xuất để nạp vào K
 4. Mở `Assets/Scenes/MainMenuScreen.unity`.
 5. Chạy Play Mode.
 
-Save được lưu tại `Application.persistentDataPath`. Trên Windows:
-
-```text
-%USERPROFILE%\AppData\LocalLow\NamTV21\PokeMaster
-```
+Game hỗ trợ AutoSave và nhiều manual save slot. Bản hiện tại ghi save qua `Application.persistentDataPath`, đồng thời vẫn có fallback đọc các save legacy nằm cạnh file thực thi.
 
 ## Phi thương mại
 
