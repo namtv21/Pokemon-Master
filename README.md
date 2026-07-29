@@ -12,7 +12,7 @@ Game nhập vai Pokémon 2D được phát triển độc lập bằng Unity và
 
 PokeMaster được xây dựng như một project gameplay và systems programming hoàn chỉnh thay vì một battle prototype riêng lẻ. Người chơi có thể khám phá nhiều khu vực, gặp Pokémon trên bản đồ hoặc qua encounter, chiến đấu, thu phục, phát triển đội hình và tiếp tục nhiệm vụ xuyên nhiều scene.
 
-Project hiện có:
+Quy mô triển khai:
 
 - 22 scene trong Build Settings
 - 250 Pokémon data assets
@@ -78,7 +78,7 @@ KVData/                 Dữ liệu companion được xuất để nạp vào K
 4. Mở `Assets/Scenes/MainMenuScreen.unity`.
 5. Chạy Play Mode.
 
-Game hỗ trợ AutoSave và nhiều manual save slot. Bản hiện tại ghi save qua `Application.persistentDataPath`, đồng thời vẫn có fallback đọc các save legacy nằm cạnh file thực thi.
+Hệ thống cung cấp AutoSave và bốn manual save slot. Dữ liệu được ghi qua `Application.persistentDataPath`; save legacy cạnh file thực thi vẫn được hỗ trợ đọc để bảo đảm tương thích ngược.
 
 ## Phi thương mại
 
