@@ -4,7 +4,6 @@ Game nhập vai Pokémon 2D được phát triển độc lập bằng Unity và
 
 [Gameplay Demo](https://youtu.be/5jgZBk3otcc) | [Portfolio Case Study](https://namtv21-portfolio.pages.dev)
 
-- **Trạng thái:** V1.0.0 Release Candidate
 - **Nền tảng:** Windows PC
 - **Vai trò:** Solo Developer
 
