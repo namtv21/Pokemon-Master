@@ -1,7 +1,5 @@
 # Changelog
 
-Các thay đổi đáng chú ý của PokeMaster được ghi lại trong file này.
-
 ## [1.0.0-rc.1] - 2026-07-17
 
 ### Added
@@ -15,13 +13,12 @@ Các thay đổi đáng chú ý của PokeMaster được ghi lại trong file n
 
 - Ổn định bootstrap khi load trực tiếp từ Main Menu.
 - Cô lập camera BattleScene khi load game từ một phiên mới.
-- Không để poison và confusion làm Pokemon giảm xuống dưới 1 HP.
+- Không để poison làm Pokemon giảm xuống dưới 1 HP.
 - Sửa luồng Status Potion và sprite battle của Nidoran F/Nidoran M.
 - Dùng thời gian unscaled cho hiệu ứng chuyển cảnh battle.
 
 ### Changed
 
-- Chuẩn hóa tên sản phẩm thành `PokeMaster`, version `1.0.0` và application identifier `com.namtv21.pokemaster`.
 - Friendship không còn phụ thuộc vào thời gian ở trong Pokemon House.
 
 ## [Unreleased]
